@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Portafolio | GitHub Pages</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">MiSitio<span>.dev</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" aria-label="Cambiar tema">🌙</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero container">
+      <h1>Hola, soy <span class="highlight">Tu Nombre</span></h1>
+      <p>Desarrollador web y creador digital. Bienvenido a mi página estática alojada gratuitamente en GitHub Pages.</p>
+      <a href="#proyectos" class="btn">Ver Proyectos</a>
+    </section>
+
+    <section id="proyectos" class="projects container">
+      <h2>Proyectos Destacados</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Proyecto Uno</h3>
+          <p>Descripción breve de tu proyecto, las tecnologías utilizadas y el problema que resuelve.</p>
+          <a href="#" class="card-link">Ver código →</a>
+        </article>
+        <article class="card">
+          <h3>Proyecto Dos</h3>
+          <p>Otra aplicación web o herramienta desarrollada con HTML, CSS y JavaScript puro.</p>
+          <a href="#" class="card-link">Ver código →</a>
+        </article>
+        <article class="card">
+          <h3>Proyecto Tres</h3>
+          <p>Un experimento creativo o solución open-source publicada en tu perfil de GitHub.</p>
+          <a href="#" class="card-link">Ver código →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contacto" class="contact container">
+      <h2>Contacto</h2>
+      <form id="contact-form" class="contact-form">
+        <input type="text" id="nombre" placeholder="Tu nombre" required>
+        <input type="email" id="email" placeholder="Tu correo electrónico" required>
+        <textarea id="mensaje" rows="4" placeholder="Escribe tu mensaje..." required></textarea>
+        <button type="submit" class="btn">Enviar mensaje</button>
+        <p id="form-status" class="status-msg"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Tu Nombre. Alojado en GitHub Pages.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
